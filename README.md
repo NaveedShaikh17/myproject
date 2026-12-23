@@ -1,10 +1,8 @@
 
-# Project Title
-
-
-
+# My project
 HEY IAM NAVEED SHAIKH.MY FIRST PROJECT BASED ON AGILE.
-## Authors
+
+## Team members
 
 - [John](https://www.github.com/octokatherine)
 - [Allien](https://www.github.com/octokatherine)
@@ -14,7 +12,7 @@ HEY IAM NAVEED SHAIKH.MY FIRST PROJECT BASED ON AGILE.
 
 
 
-## 🛠 Skills
+## 🛠 Tools and technologies
 Javascript, HTML5, CSS3,React.js...
 
 
