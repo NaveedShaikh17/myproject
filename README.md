@@ -12,8 +12,6 @@ HEY IAM NAVEED SHAIKH.MY FIRST PROJECT BASED ON AGILE.
 
 
 
-## 🛠 Tools and technologies
-Javascript, HTML5, CSS3,React.js...
 
 
 
