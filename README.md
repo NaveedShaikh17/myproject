@@ -16,6 +16,4 @@ HEY IAM NAVEED SHAIKH.MY FIRST PROJECT BASED ON AGILE.
 Javascript, HTML5, CSS3,React.js...
 
 
-## 🚀 About Me
-I'm a full stack developer...
 
